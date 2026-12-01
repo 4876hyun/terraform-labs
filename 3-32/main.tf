@@ -25,25 +25,25 @@
 #   value = var.boolean
 # }
 
-variable "list" {
-  default = [
-    "google",
-    "vmware",
-    "amazon",
-    "microsoft"
-  ]
-}
+# variable "list" {
+#   default = [
+#     "google",
+#     "vmware",
+#     "amazon",
+#     "microsoft"
+#   ]
+# }
 
 # output "list_index_0" {
 #   value = var.list[0]
 # }
 
-output "list_all" {
-  value = [
-    for name in var.list :
-    upper(name)
-  ]
-}
+# output "list_all" {
+#   value = [
+#     for name in var.list :
+#     upper(name)
+#   ]
+# }
 
 # variable "map" {
 #   default = {
@@ -51,6 +51,10 @@ output "list_all" {
 #     azure = "microsoft",
 #     gcp   = "google"
 #   }
+# }
+
+# output "map_output" {
+#   value = var.map["gcp"]
 # }
 
 # variable "set" {
